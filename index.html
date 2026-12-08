@@ -5,30 +5,23 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>siges</title>
+    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+    <style>
+      :root {
+        --chat--spacing: 1rem;
+        --chat--window--bottom: 5rem;
+        --chat--toggle--background: #1b3258;
+        --chat--toggle--hover--background: #254478;
+        --chat--header--background: #1b3258;
+      }
+      .n8n-chat-widget {
+        bottom: 4.5rem !important;
+        right: 1.25rem !important;
+      }
+    </style>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
-    
-    <!-- Widget Asistente IA -->
-    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
-    <script type="module">
-      import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
-
-      createChat({
-        webhookUrl: 'https://agente-simulacion-gcba.onrender.com/webhook/6ca0c736-a378-4871-ba0e-df3fdad9236f/chat',
-        initialMessages: [
-          '¡Hola! Soy el asistente del Centro de Simulación. ¿Qué necesitás consultar?'
-        ],
-        i18n: {
-          en: {
-            title: 'Centro de Simulación',
-            subtitle: 'Consultas de aulas, reservas y equipamiento',
-            inputPlaceholder: 'Escribí tu consulta...',
-          },
-        },
-      });
-    </script>
-    
   </body>
 </html>
