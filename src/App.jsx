@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import './App.css'
 import Login from './components/Login'
+import ChatWidget from './components/ChatWidget'
 import Pedidos from './pages/Pedidos.jsx';
 import Actividades from './pages/Actividades.jsx';
 import Usuarios from './pages/Usuarios.jsx';
@@ -683,6 +684,7 @@ async function agregarPedido(event) {
         </footer>
 
       </main>
+      <ChatWidget />
     </div>
   )
 }
